@@ -72,7 +72,7 @@ src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Kazuha-
 <br/><br/>
 
 <img width="95%"
-src="https://github-readme-activity-graph.vercel.app/graph?username=Kazuha-Anemo&bg_color=17191D&color=E7DDC9&line=91B49A&point=C75B62&area=true&hide_border=true&v=2" />
+src="https://github-activity-graph.vercel.app/graph?username=Kazuha-Anemo&bg_color=17191D&color=E7DDC9&line=91B49A&point=C75B62&area=true&hide_border=true" />
 
 </div>
 
