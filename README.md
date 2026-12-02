@@ -60,17 +60,21 @@
 
 ---
 
+
 <h2 align="center">📊 GitHub Journey</h2>
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Kazuha-Anemo&show_icons=true&hide_border=true&bg_color=17191D&title_color=C75B62&icon_color=91B49A&text_color=E7DDC9" />
+<img width="49%"
+src="https://github-readme-stats.vercel.app/api?username=Kazuha-Anemo&show_icons=true&hide_border=true&bg_color=17191D&title_color=C75B62&icon_color=91B49A&text_color=E7DDC9" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kazuha-Anemo&layout=compact&hide_border=true&bg_color=17191D&title_color=C75B62&text_color=E7DDC9" />
+<img width="49%"
+src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kazuha-Anemo&layout=compact&hide_border=true&bg_color=17191D&title_color=C75B62&text_color=E7DDC9" />
 
 <br/><br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Kazuha-Anemo&bg_color=17191D&color=E7DDC9&line=91B49A&point=C75B62&area=true&hide_border=true" />
+<img width="95%"
+src="https://github-readme-activity-graph.vercel.app/graph?username=Kazuha-Anemo&bg_color=17191D&color=E7DDC9&line=91B49A&point=C75B62&area=true&hide_border=true" />
 
 </div>
 
